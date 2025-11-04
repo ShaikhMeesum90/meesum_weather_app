@@ -1,0 +1,158 @@
+.home-container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .hero-section {
+    text-align: center;
+    padding: 4rem 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 15px;
+    margin-bottom: 2rem;
+  }
+  
+  .hero-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+  }
+  
+  .overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 1.5rem;
+  }
+  
+  .overview-card {
+    padding: 1.5rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .overview-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .chart-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 2rem 0;
+  }
+  
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  
+  .nav-card {
+    padding: 2rem;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+  }
+  
+  .nav-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .temperature { background: #ff7e5f; }
+  .precipitation { background: #4b79a1; }
+  .humidity { background: #2c3e50; }
+  .wind { background: #45b649; }
+  
+  .markov-explanation {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+  }
+  
+  .explanation-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1.5rem;
+  }
+  
+  @media (max-width: 768px) {
+    .explanation-content {
+      grid-template-columns: 1fr;
+    }
+    
+    .hero-section h1 {
+      font-size: 2rem;
+    }
+  }
+
+  .controls label {
+    margin: 10px;
+    display: inline-block;
+  }
+  
+  .controls input {
+    margin-left: 5px;
+    padding: 5px;
+    width: 80px;
+  }
+  
+  .distribution {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f5f5f5;
+  }
+
+
+  /* src/pages/WeatherStates.css */
+.weather-states-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.matrix-editor table {
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.matrix-editor td, .matrix-editor th {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.matrix-editor input {
+  width: 60px;
+  padding: 4px;
+  text-align: center;
+}
+
+.simulation-section {
+  margin: 30px 0;
+}
+
+.simulation-section button {
+  padding: 10px 20px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.historical-data pre {
+  background: #f5f5f5;
+  padding: 15px;
+  border-radius: 4px;
+  max-height: 300px;
+  overflow-y: auto;
+}
